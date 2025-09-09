@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+Here's a basic structure for a digital portfolio using HTML, CSS, and a bit of JavaScript. This portfolio will include sections for an introduction, projects, and contact information.
+
+HTML (
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Web Developer Portfolio</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <nav>
+
+            <ul>
+
+                <li><a href="                      
+
+                <li><a href="#projects">Projects</a></li>
+
+                <li><a href="                          
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <section id="about">
+
+        <h1>About Me</h1>
+
+        <p>Hello, I'm [Your Name], a web developer with a passion for creating beautiful and functional websites.</p>
+
+        <img src="profile.jpg" alt="Profile Picture">
+
+    </section>
+
+    <section id="projects">
+
+        <h1>My Projects</h1>
+
+        <div class="project-grid">
+
+            <div class="project">
+
+                <img src="project1.jpg" alt="Project 1">
+
+                <h2>Project 1</h2>
+
+                <p>A brief description of project 1.</p>
+
+            </div>
+
+            <div class="project">
+
+                <img src="project2.jpg" alt="Project 2">
+
+                <h2>Project 2</h2>
+
+                <p>A brief description of project 2.</p>
+
+            </div>
+
+            <!-- Add more projects as needed -->
+
+        </div>
+
+    </section>
+
+    <section id="contact">
+
+        <h1>Get in Touch</h1>
+
+        <form>
+
+            <label for="name">Name:</label>
+
+            <input type="text" id="name" name="name"><br><br>
+
+            <label for="email">Email:</label>
+
+            <input type="email" id="email" name="email"><br><br>
+
+            <label for="message">Message:</label>
+
+            <textarea id="message" name="message"></textarea><br><br>
+
+            <input type="submit" value="Send">
+
+        </form>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
+CSS (styles.css):
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    margin: 0;
+
+    padding: 0;
+
+}
+
+header {
+
+    background-color: #333;
+
+    color: #fff;
+
+    padding: 20px;
+
+    text-align: center;
+
+}
+
+nav ul {
+
+    list-style: none;
+
+    margin: 0;
+
+    padding: 0;
+
+}
+
+nav li {
+
+    display: inline-block;
+
+    margin-right: 20px;
+
+}
+
+nav a {
+
+    color: #fff;
+
+    text-decoration: none;
+
+}
+
+#about {
+
+    background-color: #f0f0f0;
+
+    padding: 20px;
+
+    text-align: center;
+
+}
+
+#about img {
+
+    border-radius: 50%;
+
+    height: 150px;
+
+    width: 150px;
+
+}
+
+#projects {
+
+    background-color: #fff;
+
+    padding: 20px;
+
+}
+
+.project-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+
+}
+
+.project {
+
+    background-color: #f0f0f0;
+
+    padding: 20px;
+
+    border: 1px solid #ddd;
+
+}
+
+.project img {
+
+    width: 100%;
+
+    height: 150px;
+
+    object-fit: cover;
+
+}
+
+#contact {
+
+    background-color: #f0f0f0;
+
+    padding: 20px;
+
+}
+
+form {
+
+    max-width: 500px;
+
+    margin: 0 auto;
+
+}
+
+label {
+
+    display: block;
+
+    margin-bottom: 10px;
+
+}
+
+input, textarea {
+
+    width: 100%;
+
+    padding: 10px;
+
+    margin-bottom: 20px;
+
+    border: 1px solid #ccc;
+
+}
+
+JavaScript (script.js):
+
+// Add event listener to the form submission
+
+document.querySelector('form').addEventListener('submit', (e) => {
+
+    e.preventDefault();
+
+    // Handle form submission logic here
+
+    alert('Form submitted successfully!');
+
+});
+
+This is a basic template. You can customize the HTML, CSS, and JavaScript to fit your needs and showcase your projects and skills effectively. Make sure to replace placeholder images and text with your own content.
+<!-- partial -->
+  
+</body>
+</html>
